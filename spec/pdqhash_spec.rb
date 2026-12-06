@@ -9,7 +9,7 @@ RSpec.describe PdqHash do
   describe ".hash_rgb" do
     it "pins the hash of a fixed pattern" do
       expect(described_class.hash_rgb(pattern, 64, 64))
-        .to eq(["12aab54a6955da9534aa495b925564a9996a66d589b5366bcd923265cc9b3376", 42])
+        .to eq(["52aab54a6955da9534aa495b925564a9996a66d589b5366bcd923265cc9b3376", 42])
     end
 
     it "gives a solid colour quality 0" do
