@@ -1,0 +1,11 @@
+*.gem
+ext/**/Makefile
+ext/**/*.o
+ext/**/*.so
+ext/**/*.bundle
+ext/**/mkmf.log
+ext/**/extconf.h
+lib/pdqhash/*.so
+lib/pdqhash/*.bundle
+tmp/
+Gemfile.lock
