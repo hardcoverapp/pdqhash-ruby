@@ -1,0 +1,4 @@
+pdqhash bundles the PDQ hashing core from Meta's ThreatExchange (https://github.com/meta/ThreatExchange, pdq/cpp), unmodified, under ext/pdqhash/vendor/.
+That code is BSD-licensed; see ext/pdqhash/vendor/LICENSE.
+
+The upstream commit is in ext/pdqhash/vendor/REVISION.
